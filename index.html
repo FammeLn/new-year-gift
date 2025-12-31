@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новогодний Семейный Квиз 2026</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="snow-container"></div>
+    
+    <!-- Управление звуком -->
+    <button id="sound-toggle" class="sound-btn">🔇</button>
+    <audio id="bg-music" loop>
+        <source src="George%20Michael%20-%20Last%20Christmas.mp3" type="audio/mp3">
+    </audio>
+
+    <div class="container">
+        <!-- Главное меню -->
+        <div id="main-menu" class="screen active">
+            <h1>🎄 С Новым Годом, Семья! 🎄</h1>
+            <p class="subtitle">Выбирайте, чем займемся:</p>
+            <div class="menu-buttons">
+                <button id="btn-quiz" class="btn menu-btn">🎅 Новогодняя Викторина</button>
+                <button id="btn-cards" class="btn menu-btn">💌 Открытки для родных</button>
+            </div>
+        </div>
+
+        <!-- Стартовый экран Квиза -->
+        <div id="start-screen" class="screen hidden">
+            <h1>🎅 Семейный Квиз 2026 🎅</h1>
+            <p class="subtitle">Проверим знания и вспомним лучшее!</p>
+            <div class="decoration">🎁❄️🎄</div>
+            <button id="start-btn" class="btn">Начать игру!</button>
+            <button class="btn-back btn-secondary">⬅ В меню</button>
+        </div>
+
+        <!-- Экран вопроса -->
+        <div id="quiz-screen" class="screen hidden">
+            <div class="progress-bar">
+                <div id="progress" class="progress"></div>
+            </div>
+            <div class="question-container">
+                <h2 id="question-text">Текст вопроса</h2>
+            </div>
+            <div id="answers-container" class="answers-grid">
+                <!-- Кнопки ответов будут здесь -->
+            </div>
+            <!-- Кнопка для дискуссионных вопросов -->
+            <button id="next-btn" class="btn hidden">Дальше ➡</button>
+        </div>
+
+        <!-- Экран результатов -->
+        <div id="result-screen" class="screen hidden">
+            <h2>🎉 Игра окончена! 🎉</h2>
+            <div class="score-circle">
+                <span id="score">0</span>
+                <span class="total">из <span id="total-questions">0</span></span>
+            </div>
+            <p id="result-message">Ты молодец!</p>
+            <button id="restart-btn" class="btn">Сыграть еще раз</button>
+            <button class="btn-back btn-secondary">⬅ В меню</button>
+        </div>
+
+        <!-- Экран Открыток -->
+        <div id="cards-screen" class="screen hidden">
+            <h2>💌 С Любовью к Семье 💌</h2>
+            <div class="cards-grid">
+                <!-- Открытки генерируются JS -->
+            </div>
+            <button class="btn-back btn-secondary" style="margin-top: 20px;">⬅ В меню</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
