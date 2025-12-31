@@ -1,0 +1,6 @@
+node_modules/
+.azure/
+infra/
+server.js
+package.json
+package-lock.json
